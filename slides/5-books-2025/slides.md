@@ -1,6 +1,5 @@
 ---
 theme: ./theme
-colorSchema: dark # dark | light
 favicon: 'images/favicon.png' # favicon
 
 # AUTHOR DETAILS
@@ -40,6 +39,16 @@ mdc: true # enable MDC Syntax: https://sli.dev/features/mdc
 
 
 </div>
+
+---
+transition: fade-out
+---
+
+<Quote 
+    quote="Sparks die in me only to be reborn as thunder and lightning."
+    author="Emil Cioran"
+    title="On the Heights of Despair"></Quote>
+
 
 ---
 transition: fade-out

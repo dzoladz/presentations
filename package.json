@@ -8,6 +8,7 @@
     "build": "slidev-workspace build"
   },
   "dependencies": {
+    "seedrandom": "^3.0.5",
     "slidev-workspace": "^0.9.3"
   },
   "keywords": [

@@ -1,0 +1,19 @@
+:root {
+  /* Custom colors
+  Minimalist + Fresh + Authoritative Color Schemes
+  :: cool, modern, energetic, and confident messaging
+
+  Base: Slate 900 — #1A1F2A
+  Surface: Slate 100 — #F2F4F7
+  Primary Accent: Electric Blue — #2F8FFF
+  Secondary Accent: Soft Aqua — #A7E8F2
+  Highlight: White — #FFFFFF
+  */
+  --slidev-theme-background: #1A1F2A;
+  --slidev-theme-color: #F2F4F7;
+
+}
+
+html, body, #app, #page-root {
+  font-family: 'CMU Concrete', serif;
+}
