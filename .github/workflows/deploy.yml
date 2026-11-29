@@ -10,34 +10,29 @@ permissions:
   pages: write
   id-token: write
 
+# Allow only one concurrent deployment
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
+    name: Build presentations
     runs-on: ubuntu-latest
-
     steps:
-      - uses: actions/checkout@v6
-
-      - uses: actions/setup-node@v6
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
         with:
           node-version: 24
-
-      - name: Setup @antfu/ni
-        run: npm i -g @antfu/ni
-
       - name: Install dependencies
-        run: nci
-
+        run: pnpm install
       - name: Prepare deploy folder
         run: rm -rf dist && mkdir dist
-
       - name: Build all slides and preview app as index
         run: |
-          pnpm build
-
+          pnpm -r build
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

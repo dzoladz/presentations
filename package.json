@@ -1,26 +1,11 @@
 {
-  "name": "slidev-workspace-starter",
-  "version": "1.0.0",
+  "name": "presentations",
+  "version": "0.1.0",
   "description": "A workspace for Slidev presentations",
-  "scripts": {
-    "export-og": "slidev-workspace export-og",
-    "preview": "slidev-workspace preview",
-    "build": "slidev-workspace build"
-  },
-  "dependencies": {
-    "seedrandom": "^3.0.5",
-    "slidev-workspace": "^0.9.3"
-  },
-  "keywords": [
-    "slidev",
-    "workspace",
-    "presentation",
-    "slides",
-    "slidev-workspace"
-  ],
-  "author": "Leo Chiu",
+  "author": "Derek Zoladz",
   "license": "MIT",
-  "devDependencies": {
-    "playwright-chromium": "^1.56.1"
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": ""
   }
 }
