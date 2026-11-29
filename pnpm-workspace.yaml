@@ -1,2 +1,5 @@
 packages:
   - 'presentations/*'
+
+allowBuilds:
+  playwright-chromium: true
