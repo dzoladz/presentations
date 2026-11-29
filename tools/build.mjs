@@ -9,7 +9,7 @@ import {fileURLToPath} from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const inputDir = path.join(root, 'presentations');
-const outputDir = path.join(root, 'dist');
+const outputDir = path.join(root, 'docs');
 const basePrefix = '';
 
 // Search for presentations
