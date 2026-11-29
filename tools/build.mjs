@@ -73,7 +73,7 @@ for (const name of presentations) {
   console.log(presentation);
   presentationCards.push(presentation);
 
-  console.log(`✔ Built "${presentation.title}" → dist/${name}/`);
+  console.log(`✔ Built "${presentation.title}" → docs/${name}/`);
 }
 
 // Presentation card template
@@ -99,5 +99,5 @@ const template = fs.readFileSync(templatePath, 'utf8');
 const indexHtml = template.replace('{{ cards }}', cards);
 fs.writeFileSync(path.join(outputDir, 'index.html'), indexHtml);
 
-console.log('\n✔ Generated dist/index.html');
-console.log(`\n🎉 Done! Built ${presentations.length} presentation(s) into dist/`);
+console.log('\n✔ Generated docs/index.html');
+console.log(`\n🎉 Done! Built ${presentations.length} presentation(s) into docs/`);
