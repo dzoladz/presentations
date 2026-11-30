@@ -9,7 +9,7 @@ import {fileURLToPath} from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const inputDir = path.join(root, 'presentations');
-const outputDir = path.join(root, 'docs');
+const outputDir = path.join(root, 'dist');
 const basePrefix = '';
 
 // Search for presentations
@@ -73,7 +73,7 @@ for (const name of presentations) {
   console.log(presentation);
   presentationCards.push(presentation);
 
-  console.log(`✔ Built "${presentation.title}" → docs/${name}/`);
+  console.log(`✔ Built "${presentation.title}" → dist/${name}/`);
 }
 
 // Presentation card template
@@ -99,5 +99,5 @@ const template = fs.readFileSync(templatePath, 'utf8');
 const indexHtml = template.replace('{{ cards }}', cards);
 fs.writeFileSync(path.join(outputDir, 'index.html'), indexHtml);
 
-console.log('\n✔ Generated docs/index.html');
-console.log(`\n🎉 Done! Built ${presentations.length} presentation(s) into docs/`);
+console.log('\n✔ Generated dist/index.html');
+console.log(`\n🎉 Done! Built ${presentations.length} presentation(s) into dist/`);

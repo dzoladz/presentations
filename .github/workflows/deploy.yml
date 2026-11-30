@@ -22,6 +22,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
       - name: Install pnpm
         uses: pnpm/setup@v1
         with:
@@ -35,14 +37,14 @@ jobs:
       - name: Install dependencies
         run: pnpm install
       - name: Prepare deploy folder
-        run: rm -rf docs && mkdir docs
+        run: rm -rf dist && mkdir dist
       - name: Build all slides and preview app as index
         run: |
           pnpm -r build
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: docs
+          path: dist
 
   deploy:
     environment:
