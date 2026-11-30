@@ -40,7 +40,7 @@ jobs:
         run: rm -rf dist && mkdir dist
       - name: Build all slides and preview app as index
         run: |
-          pnpm -r build
+          node tools/build.mjs
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
