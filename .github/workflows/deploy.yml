@@ -45,6 +45,16 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist
+      - name: Inspect deployment directory
+        run: |
+          echo "Root directory:"
+          ls -la
+
+          echo "Dist directory:"
+          ls -la dist
+
+          echo "All generated HTML files:"
+          find . -name "*.html" -not -path "./node_modules/*"
 
   deploy:
     environment:
