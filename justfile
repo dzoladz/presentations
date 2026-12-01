@@ -26,7 +26,8 @@ install:
     pnpm install
 
 run:
-    pnpm run preview
+    @cd dist; \
+    pnpm serve
 
 build:
     node tools/build.mjs

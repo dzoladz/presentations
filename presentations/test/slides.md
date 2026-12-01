@@ -1,4 +1,7 @@
 ---
+# ====================================================================
+# GLOBAL OPTIONS
+# ====================================================================
 theme: seriph
 advanceDebounce: 300
 colorSchema: auto
@@ -6,7 +9,7 @@ aspectRatio: 16/9
 transition: slide-left
 clickAnimation: fade-in
 comark: true
-favicon: /images/favicon/favicon.png
+favicon: images/favicon/favicon.png
 contextMenu: true
 wakeLock: true
 pwa: false
@@ -19,11 +22,11 @@ htmlAttrs:
   dir: ltr
   lang: en
   
-#
+# ====================================================================
 # Slides
-#
-title: Slidev
-background: /images/covers/Solaris1972.jpg
+# ====================================================================
+title: Test Presentation
+background: images/covers/Solaris1972.jpg
 backgroundAlt: Solaris 1972
 duration: 35min
 info: false
@@ -37,19 +40,16 @@ class: text-center
 seoMeta:
   ogTitle: Test Presentation
   ogDescription: Presentation slides for Test Presentation
-  ogImage: /images/covers/Solaris1972.jpg
-  #ogUrl: https://example.com
+  ogImage: images/covers/Solaris1972.jpg
   twitterCard: summary_large_image
   twitterTitle: Test Presentation
   twitterDescription: Presentation slides for Test Presentation
-  twitterImage: /images/covers/Solaris1972.jpg
-  # twitterSite: username
-  # twitterUrl: https://example.com
+  twitterImage: images/covers/Solaris1972.jpg
 
-#
+# ====================================================================
 # EXPORT OPTIONS
 # https://sli.dev/guide/exporting.html
-#
+# ====================================================================
 keywords: presentation,slides,slidev
 browserExporter: true
 download: true
@@ -61,34 +61,34 @@ export:
   withClicks: false
   withToc: false
 
-#
+# ====================================================================
 # CODE
-#
+# ====================================================================
 lineNumbers: false
 monaco: true
 
-#
+# ====================================================================
 # FONTS | https://sli.dev/custom/config-fonts.html
 # auto-imported from Google fonts
-#
+# ====================================================================
 fonts:
  sans: Roboto
  serif: Roboto Slab
  mono: Fira Code
 
-#
+# ====================================================================
 # DRAWING | https://sli.dev/guide/drawing.html
-#
+# ====================================================================
 drawings:
   enabled: true
   persist: false
   presenterOnly: true
   syncAll: true
 
-#
+# ====================================================================
 # EXTRAS
 # https://sli.dev/guide/theme-addon.html#use-addon
-#
+# ====================================================================
 addons: []
 ---
 

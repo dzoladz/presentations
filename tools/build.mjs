@@ -99,5 +99,11 @@ const template = fs.readFileSync(templatePath, 'utf8');
 const indexHtml = template.replace('{{ cards }}', cards);
 fs.writeFileSync(path.join(outputDir, 'index.html'), indexHtml);
 
+// Move favicon.png and laptop.jpg to dist/
+const img1 = fs.readFileSync(path.join(__dirname, 'favicon.png'));
+const img2 = fs.readFileSync(path.join(__dirname, 'laptop.jpg'));
+fs.writeFileSync(path.join(outputDir, 'favicon.png'), img1);
+fs.writeFileSync(path.join(outputDir, 'laptop.jpg'), img2);
+
 console.log('\n✔ Generated dist/index.html');
 console.log(`\n🎉 Done! Built ${presentations.length} presentation(s) into dist/`);
